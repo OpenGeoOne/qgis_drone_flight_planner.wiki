@@ -100,14 +100,11 @@ Purchase one of our online courses or e-book on the GeoOne platform.
 
 
 ## Authors
-Prof Cazaroli 
 <div style="text-align: center;">
 <a
  href="https://www.linkedin.com/in/prof-cazaroli-458377274/" target="_blank"><b>Prof Cazaroli</b></a>
-
 <br>
 
-Leandro França
 <div style="text-align: center;"><a
  href="https://www.linkedin.com/in/leandro-fran%C3%A7a-93093714b/" target="_blank"><b>Leandro França</b></a>
 <br>
