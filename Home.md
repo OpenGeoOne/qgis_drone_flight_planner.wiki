@@ -101,17 +101,13 @@ Purchase one of our online courses or e-book on the GeoOne platform.
 
 ## Authors
 Prof Cazaroli 
-<div style="text-align: center;"><a
- href="https://www.linkedin.com/in/prof-cazaroli-458377274/" target="_blank"><img
- style="border: 0px solid ;width: 20px" alt="GeoCAR no QGIS"
- title="Prof Cazaroli"
- src="https://user-images.githubusercontent.com/52215653/163875911-3ff4d34b-bf67-4b2b-9d2c-8525c1c011a6.png"></a>
+<div style="text-align: center;">
+<a
+ href="https://www.linkedin.com/in/prof-cazaroli-458377274/" target="_blank"><b>Prof Cazaroli</b></a>
+
 <br>
 
 Leandro França
 <div style="text-align: center;"><a
- href="https://www.linkedin.com/in/leandro-fran%C3%A7a-93093714b/" target="_blank"><img
- style="border: 0px solid ;width: 20px" alt="GeoCAR no QGIS"
- title="Leandro França"
- src="https://user-images.githubusercontent.com/52215653/163875911-3ff4d34b-bf67-4b2b-9d2c-8525c1c011a6.png"></a>
+ href="https://www.linkedin.com/in/leandro-fran%C3%A7a-93093714b/" target="_blank"><b>Leandro França</b></a>
 <br>
